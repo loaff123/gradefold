@@ -1,6 +1,6 @@
 # GradeFold
 
-[简体中文](#简体中文)
+[Open the explorer](https://loaff123.github.io/gradefold/) · [简体中文](#简体中文)
 
 Lower the freight yard by 8 mm and the largest possible imbalance is 240.91 m³. That still breaks the 230 m³ export cap. Lower it by 3 mm instead and the modeled balance stays between −249.82 and +229.79 m³, inside both haul limits.
 
