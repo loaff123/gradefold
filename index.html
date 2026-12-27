@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; connect-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>GradeFold · Earthworks</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<header><div class="bar">
+<svg width="34" height="34" viewBox="0 0 36 36" aria-hidden="true"><path fill="#ffb883" d="M2 25 17 3 17 18Z"/><path fill="#a2d9ca" d="M19 3 34 25 19 18ZM2 28 18 21 34 28 18 34Z"/></svg>
+<strong>GradeFold</strong><span class="strap" data-zh="土方平衡分析">Earthwork balance</span>
+<button id="lang">简体中文</button>
+</div></header>
+<main>
+<section class="intro"><div><h1 data-zh="场地标高与土方平衡">Set the pad elevation</h1>
+<p data-zh="调整设计面，核对场内余缺和运输限额，找出最值得补测的网格。">Shift the design plane, check haul limits and see which cells to survey first.</p></div>
+<div class="flex"><label><span class="sr" data-zh="场地">Site</span><select id="site">
+<option value="yard" data-zh="堆场 · 假设地形">Freight yard · synthetic</option>
+<option value="swiss" data-zh="瑞士 · 实际地形模型">Switzerland · terrain model</option>
+<option value="saddle" data-zh="鞍形单元 · 反例">Saddle · counterexample</option>
+<option value="custom" disabled data-zh="自定义场地">Custom site</option>
+</select></label><button id="edit" data-zh="编辑数据">Edit site</button></div></section>
+<div class="layout">
+<section class="card panel">
+<div class="row"><h2 data-zh="设计面偏移">Grade shift</h2><label><span class="sr" data-zh="设计面偏移">Grade shift</span><input id="mm" type="number" step="1"> mm</label></div>
+<label><span class="sr" data-zh="调整偏移量（毫米）">Shift in mm</span><input type="range" id="slide"></label>
+<div class="row small" id="extent"></div>
+<div class="twins"><button id="optimal"></button><button id="allowed"></button></div>
+<p id="status" role="status"></p>
+<div id="limits" class="small"></div>
+<div id="alternatives" class="small"></div>
+<details id="caps"><summary data-zh="修改运输限额">Adjust haul limits</summary>
+<form id="budget">
+<label><span data-zh="运入 m³">Import m³</span><input type="number" id="imports" required min="0" max="1000000000000"></label>
+<label><span data-zh="运出 m³">Export m³</span><input type="number" id="exports" required min="0" max="1000000000000"></label>
+<button data-zh="应用限额">Set limits</button>
+</form>
+</details>
+<hr>
+<h2 data-zh="净方量范围 · 压实方 m³">Net balance · compacted m³</h2>
+<div class="twins" id="ends"><button id="low"></button><button id="high"></button></div>
+<p class="small" data-zh="负值表示需运入，正值表示需运出。数值为近似值，限额按精确值判定。选择端点查看对应地形。">Negative needs imports. Positive needs exports. Values are rounded. Limits use exact comparisons. Pick an endpoint to see its surface.</p>
+<div class="readout" id="totals"></div>
+</section>
+<section class="card surface">
+<div class="row"><h2 id="surface"></h2><span class="small" id="stats"></span></div>
+<div id="mapwrap"><svg id="map" tabindex="0" role="application" aria-describedby="navigate"></svg></div>
+<div class="legend"><span class="cut" data-zh="挖方">Cut</span><span class="fill" data-zh="填方">Fill</span><span class="equal" data-zh="齐平">Level</span><span data-zh="① 补测顺序">① Survey order</span><b>↑ N</b></div>
+<div class="small" id="navigate" data-zh="示意网格。点击或用方向键选择，按 [ 或 ] 遍历有效单元。空白处不计入。">Schematic grid. Click or use arrows. Press [ or ] to cycle through active cells. Blank cells are excluded.</div>
+<div class="small" id="source"></div>
+<div class="flex locator">
+<label><span data-zh="行">Row</span> <input id="row" type="number" min="1"></label>
+<label><span data-zh="列">Col</span> <input id="col" type="number" min="1"></label>
+<button id="find" data-zh="定位">Find</button>
+<span role="alert" id="missing"></span>
+</div>
+<div class="row inspect"><div id="cell" aria-live="polite"></div><div class="flex">
+<button id="D">D ╲</button><button id="U">U ╱</button><button id="unknown" data-zh="未知">Unknown</button></div></div>
+</section>
+</div>
+<section class="card survey"><div>
+<h2 data-zh="先补测哪些单元？">Where to survey first</h2>
+<p class="small" data-zh="按当前偏移量计算。每次确认一个单元的对角线。数字表示净方量区间至少能缩小多少，单位 m³。高度误差与材料利用率范围保持不变。">At this shift, resolve one diagonal per visit. Each value is the minimum reduction in interval width in m³. Height and yield bounds stay fixed.</p>
+</div><div><div class="row"><label><span data-zh="补测数">Visits</span> <input type="number" id="k" min="0" value="5"></label><strong id="gain"></strong></div>
+<div class="flex" id="rank"></div></div></section>
+<footer><div class="flex"><strong data-zh="本机下载">Save locally</strong>
+<button id="job">job.json</button><button id="report">report.json</button><button id="cells">cells.csv</button></div>
+<p class="small" data-zh="只用于初步估算。示例设计面、误差与利用率均为假设。刷新会清除修改。">For preliminary estimates only. Example designs, error bounds and yields are assumptions. Reload clears edits.</p>
+<a href="https://github.com/loaff123/gradefold" data-zh="模型、数据格式与验证">Model, input format &amp; verification</a></footer>
+</main>
+<dialog id="editor" aria-labelledby="heading">
+<div class="row"><h2 id="heading" data-zh="编辑或导入场地">Edit or import site</h2><button id="cancel" data-zh="取消">Cancel</button></div>
+<p class="small" data-zh="仅在浏览器中处理。整数毫米，利用率为千分数，运入与运出限额为整数压实方 m³。D 为西北至东南，U 为东北至西南，? 未知，. 排除。">Processed locally. Use integer mm, yield in thousandths and whole compacted m³ for limits. D joins NW to SE, U joins NE to SW, ? is unknown and . excludes a cell.</p>
+<label><span data-zh="从文件读取">Load file</span> <input type="file" accept=".json" id="file"></label>
+<label><span class="sr">JSON</span><textarea id="raw" spellcheck="false"></textarea></label>
+<div role="alert" id="error"></div>
+<button id="apply" data-zh="应用并重新优化">Apply &amp; optimise</button>
+</dialog>
+</body>
+</html>

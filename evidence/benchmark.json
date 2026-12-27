@@ -1,0 +1,2229 @@
+{
+  "seed": 976213,
+  "summary": {
+    "opt": {
+      "strict": 0,
+      "violations": 28,
+      "meanRegret": 0,
+      "maxRegret": 0
+    },
+    "D": {
+      "strict": 51,
+      "violations": 29,
+      "meanRegret": 34.81627919836039,
+      "maxRegret": 72.31540368817855
+    },
+    "U": {
+      "strict": 50,
+      "violations": 27,
+      "meanRegret": 36.094223767527694,
+      "maxRegret": 82.09976517689859
+    },
+    "corner": {
+      "strict": 50,
+      "violations": 28,
+      "meanRegret": 68.60148928895656,
+      "maxRegret": 117.59981679671898
+    },
+    "visits": {
+      "strict": 41,
+      "extra": 90.3133004772471
+    }
+  },
+  "results": [
+    {
+      "name": "0",
+      "opt": {
+        "shift": 96,
+        "lo": -328.531300450501,
+        "hi": 329.5759011056521,
+        "loss": 329.5759011056521,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": 77,
+      "D": {
+        "shift": 86,
+        "lo": -313.08690978123826,
+        "hi": 348.45978539575344,
+        "loss": 348.45978539575344,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": 82,
+        "lo": -306.91765018751556,
+        "hi": 356.01293904361046,
+        "loss": 356.01293904361046,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": 158,
+        "lo": -424.97436001297484,
+        "hi": 212.4639226790957,
+        "loss": 424.97436001297484,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 58.57378436321824,
+      "warp": 54.059699314217646
+    },
+    {
+      "name": "1",
+      "opt": {
+        "shift": 29,
+        "lo": -410.04109474209775,
+        "hi": 409.4543851906795,
+        "loss": 410.04109474209775,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": 28,
+      "D": {
+        "shift": 18,
+        "lo": -392.10516789072744,
+        "hi": 431.1517932007247,
+        "loss": 431.1517932007247,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": 7,
+        "lo": -374.2128875675271,
+        "hi": 452.84723750750214,
+        "loss": 452.84723750750214,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": 81,
+        "lo": -495.42381615576136,
+        "hi": 306.85791804610335,
+        "loss": 495.42381615576136,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 73.4221151754536,
+      "warp": 71.12964039077178
+    },
+    {
+      "name": "2",
+      "opt": {
+        "shift": -177,
+        "lo": -441.9181750448715,
+        "hi": 441.77028384160064,
+        "loss": 441.9181750448715,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -177,
+      "D": {
+        "shift": -195,
+        "lo": -413.0918451172988,
+        "hi": 475.84265586986476,
+        "loss": 475.84265586986476,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -197,
+        "lo": -409.89541039354685,
+        "hi": 479.6282048071451,
+        "loss": 479.6282048071451,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -114,
+        "lo": -543.6357546838673,
+        "hi": 322.48263958241324,
+        "loss": 543.6357546838673,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 64.44981105844738,
+      "warp": 61.67234060942582
+    },
+    {
+      "name": "3",
+      "opt": {
+        "shift": -161,
+        "lo": -571.6348600821973,
+        "hi": 570.4365872053155,
+        "loss": 571.6348600821973,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -161,
+      "D": {
+        "shift": -192,
+        "lo": -519.6500789207404,
+        "hi": 631.7340762206898,
+        "loss": 631.7340762206898,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -179,
+        "lo": -541.4070437553088,
+        "hi": 606.0300328130384,
+        "loss": 606.0300328130384,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -100,
+        "lo": -674.941374086595,
+        "hi": 449.78595271982493,
+        "loss": 674.941374086595,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 76.15368962877919,
+      "warp": 72.61695279645161
+    },
+    {
+      "name": "4",
+      "opt": {
+        "shift": -148,
+        "lo": -529.2385889759111,
+        "hi": 530.1899889751794,
+        "loss": 530.1899889751794,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -77,
+      "D": {
+        "shift": -168,
+        "lo": -498.3398270422747,
+        "hi": 566.8684381983393,
+        "loss": 566.8684381983393,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -179,
+        "lo": -481.395658005029,
+        "hi": 587.040046810524,
+        "loss": 587.040046810524,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -72,
+        "lo": -647.7898057718984,
+        "hi": 390.77905416675264,
+        "loss": 647.7898057718984,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 54.95246683781184,
+      "warp": 52.702292955350714
+    },
+    {
+      "name": "5",
+      "opt": {
+        "shift": -143,
+        "lo": -328.72284387944865,
+        "hi": 327.01365438300417,
+        "loss": 328.72284387944865,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -143,
+      "D": {
+        "shift": -157,
+        "lo": -306.32611371649335,
+        "hi": 353.91442268388823,
+        "loss": 353.91442268388823,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -153,
+        "lo": -312.71981136265487,
+        "hi": 346.2286422901718,
+        "loss": 346.2286422901718,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -74,
+        "lo": -439.8576059813813,
+        "hi": 194.41048516039936,
+        "loss": 439.8576059813813,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 54.95052374099936,
+      "warp": 52.20987748566287
+    },
+    {
+      "name": "6",
+      "opt": {
+        "shift": -94,
+        "lo": -401.2888284803036,
+        "hi": 400.2078232650106,
+        "loss": 401.2888284803036,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": -159,
+      "D": {
+        "shift": -112,
+        "lo": -373.04203096951585,
+        "hi": 434.0583210574687,
+        "loss": 434.0583210574687,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -109,
+        "lo": -377.7408961258546,
+        "hi": 428.41673506724385,
+        "loss": 428.41673506724385,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -36,
+        "lo": -493.17387098675607,
+        "hi": 291.11708110913645,
+        "loss": 493.17387098675607,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 68.60850012087646,
+      "warp": 63.56967821770987
+    },
+    {
+      "name": "7",
+      "opt": {
+        "shift": -388,
+        "lo": -444.0811840461612,
+        "hi": 444.52299035530194,
+        "loss": 444.52299035530194,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": -410,
+      "D": {
+        "shift": -401,
+        "lo": -423.2886466767371,
+        "hi": 469.00611770639676,
+        "loss": 469.00611770639676,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -413,
+        "lo": -404.1463832160152,
+        "hi": 491.60515072792714,
+        "loss": 491.60515072792714,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -354,
+        "lo": -498.72941699950826,
+        "hi": 380.48606322575785,
+        "loss": 498.72941699950826,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 67.02546103284874,
+      "warp": 65.11783862424934
+    },
+    {
+      "name": "8",
+      "opt": {
+        "shift": -79,
+        "lo": -553.266311191799,
+        "hi": 554.1393817087693,
+        "loss": 554.1393817087693,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -104,
+        "lo": -513.987078165778,
+        "hi": 600.7439178519317,
+        "loss": 600.7439178519317,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -105,
+        "lo": -512.4196016459741,
+        "hi": 602.6080645874551,
+        "loss": 602.6080645874551,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -25,
+        "lo": -638.7094833570936,
+        "hi": 453.46764478532117,
+        "loss": 638.7094833570936,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 72.1082687491516,
+      "warp": 70.55196814228592
+    },
+    {
+      "name": "9",
+      "opt": {
+        "shift": -74,
+        "lo": -584.2286466730143,
+        "hi": 585.3346371575592,
+        "loss": 585.3346371575592,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -105,
+        "lo": -535.9091865501224,
+        "hi": 642.5491084291807,
+        "loss": 642.5491084291807,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -95,
+        "lo": -551.4668565549589,
+        "hi": 624.092991531153,
+        "loss": 624.092991531153,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -32,
+        "lo": -650.1185391206125,
+        "hi": 507.815859979527,
+        "loss": 650.1185391206125,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 64.69813969846477,
+      "warp": 61.05021976103139
+    },
+    {
+      "name": "10",
+      "opt": {
+        "shift": -69,
+        "lo": -365.47822318406077,
+        "hi": 364.0455,
+        "loss": 365.47822318406077,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -69,
+      "D": {
+        "shift": -71,
+        "lo": -362.27473674194357,
+        "hi": 367.9515,
+        "loss": 367.9515,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -89,
+        "lo": -333.488185296214,
+        "hi": 403.1055,
+        "loss": 403.1055,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -7,
+        "lo": -465.27904705335123,
+        "hi": 242.9595,
+        "loss": 465.27904705335123,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 74.74809816127595,
+      "warp": 73.60690256733531
+    },
+    {
+      "name": "11",
+      "opt": {
+        "shift": -408,
+        "lo": -425.5854461164773,
+        "hi": 424.5337555238081,
+        "loss": 425.5854461164773,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -408,
+      "D": {
+        "shift": -438,
+        "lo": -376.7688601975863,
+        "hi": 483.19302143134144,
+        "loss": 483.19302143134144,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -412,
+        "lo": -419.062660537636,
+        "hi": 432.35490899826425,
+        "loss": 432.35490899826425,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -339,
+        "lo": -538.7693841108795,
+        "hi": 289.62282548337356,
+        "loss": 538.7693841108795,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 68.53927003517288,
+      "warp": 65.76517636683178
+    },
+    {
+      "name": "12",
+      "opt": {
+        "shift": -140,
+        "lo": -502.4866853122059,
+        "hi": 503.8032642780883,
+        "loss": 503.8032642780883,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -156,
+        "lo": -476.608719882217,
+        "hi": 534.7905622673528,
+        "loss": 534.7905622673528,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -166,
+        "lo": -460.4719744788991,
+        "hi": 554.1580168682011,
+        "loss": 554.1580168682011,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -91,
+        "lo": -582.1876085257404,
+        "hi": 408.90949359757593,
+        "loss": 582.1876085257404,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 66.69364673076777,
+      "warp": 65.32415493606678
+    },
+    {
+      "name": "13",
+      "opt": {
+        "shift": -307,
+        "lo": -533.4434278732602,
+        "hi": 531.7706611208819,
+        "loss": 533.4434278732602,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -346,
+        "lo": -471.39730393988674,
+        "hi": 605.7588315614388,
+        "loss": 605.7588315614388,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -319,
+        "lo": -514.3054813900268,
+        "hi": 554.535549993154,
+        "loss": 554.535549993154,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -268,
+        "lo": -595.9278423949513,
+        "hi": 457.7890858767782,
+        "loss": 595.9278423949513,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 68.92005964487922,
+      "warp": 67.08740769866905
+    },
+    {
+      "name": "14",
+      "opt": {
+        "shift": -171,
+        "lo": -570.4813863369221,
+        "hi": 569.5442371262775,
+        "loss": 570.4813863369221,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -184,
+        "lo": -549.5212342789948,
+        "hi": 594.5162539917092,
+        "loss": 594.5162539917092,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -211,
+        "lo": -506.16203903733515,
+        "hi": 646.3844382154638,
+        "loss": 646.3844382154638,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -132,
+        "lo": -633.6840984155251,
+        "hi": 494.63442278885543,
+        "loss": 633.6840984155251,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 66.87082351312898,
+      "warp": 66.87082351312898
+    },
+    {
+      "name": "15",
+      "opt": {
+        "shift": -308,
+        "lo": -285.5238720872143,
+        "hi": 283.5957393280284,
+        "loss": 285.5238720872143,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -308,
+      "D": {
+        "shift": -325,
+        "lo": -258.5135368521179,
+        "hi": 316.6248813497444,
+        "loss": 316.6248813497444,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -311,
+        "lo": -280.7515272940415,
+        "hi": 289.42425376793426,
+        "loss": 289.42425376793426,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -242,
+        "lo": -391.1421857593466,
+        "hi": 155.38544515561262,
+        "loss": 391.1421857593466,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 60.14969721165741,
+      "warp": 59.23199296752766
+    },
+    {
+      "name": "16",
+      "opt": {
+        "shift": -272,
+        "lo": -406.8936412773475,
+        "hi": 408.4155267683958,
+        "loss": 408.4155267683958,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -267,
+      "D": {
+        "shift": -289,
+        "lo": -379.3756138439966,
+        "hi": 441.48750077982925,
+        "loss": 441.48750077982925,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -286,
+        "lo": -384.225699167826,
+        "hi": 435.65109143046357,
+        "loss": 435.65109143046357,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -213,
+        "lo": -503.0379980443197,
+        "hi": 293.65539630580406,
+        "loss": 503.0379980443197,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 61.89635799484898,
+      "warp": 60.67960628826583
+    },
+    {
+      "name": "17",
+      "opt": {
+        "shift": -220,
+        "lo": -416.49859008318606,
+        "hi": 416.4774267275369,
+        "loss": 416.49859008318606,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -220,
+      "D": {
+        "shift": -243,
+        "lo": -382.2615588782054,
+        "hi": 457.8809417502905,
+        "loss": 457.8809417502905,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -234,
+        "lo": -395.64244774803416,
+        "hi": 441.67897480103017,
+        "loss": 441.67897480103017,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -173,
+        "lo": -486.88359445637906,
+        "hi": 331.88579545683444,
+        "loss": 486.88359445637906,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 66.33623185003215,
+      "warp": 66.33623185003215
+    },
+    {
+      "name": "18",
+      "opt": {
+        "shift": -226,
+        "lo": -486.0898378781811,
+        "hi": 484.5072520876335,
+        "loss": 486.0898378781811,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -249,
+        "lo": -449.3878946695359,
+        "hi": 528.3969089530061,
+        "loss": 528.3969089530061,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -245,
+        "lo": -455.76047898530527,
+        "hi": 520.7634641490158,
+        "loss": 520.7634641490158,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -181,
+        "lo": -558.3176982569099,
+        "hi": 398.65466903468183,
+        "loss": 558.3176982569099,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 69.00479523923856,
+      "warp": 67.29242178891619
+    },
+    {
+      "name": "19",
+      "opt": {
+        "shift": -193,
+        "lo": -588.8222914692694,
+        "hi": 588.5610666613903,
+        "loss": 588.8222914692694,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -219,
+        "lo": -545.8206277957936,
+        "hi": 639.3653524206196,
+        "loss": 639.3653524206196,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -216,
+        "lo": -550.7724752334015,
+        "hi": 633.5028423839793,
+        "loss": 633.5028423839793,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -147,
+        "lo": -665.372557415688,
+        "hi": 498.69968289847407,
+        "loss": 665.372557415688,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 80.40118846845303,
+      "warp": 79.20013141811836
+    },
+    {
+      "name": "20",
+      "opt": {
+        "shift": -297,
+        "lo": -346.53364577683743,
+        "hi": 345.9821074330833,
+        "loss": 346.53364577683743,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -297,
+      "D": {
+        "shift": -310,
+        "lo": -326.26281079998546,
+        "hi": 370.55820632985865,
+        "loss": 370.55820632985865,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -316,
+        "lo": -316.92390331808366,
+        "hi": 381.9019440200555,
+        "loss": 381.9019440200555,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -234,
+        "lo": -445.47400025531425,
+        "hi": 226.92090225249032,
+        "loss": 445.47400025531425,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 63.53995415093604,
+      "warp": 57.47289329408477
+    },
+    {
+      "name": "21",
+      "opt": {
+        "shift": -139,
+        "lo": -402.5656786555801,
+        "hi": 401.6499350256924,
+        "loss": 402.5656786555801,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -139,
+      "D": {
+        "shift": -162,
+        "lo": -366.1953574424149,
+        "hi": 446.2148037235364,
+        "loss": 446.2148037235364,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -154,
+        "lo": -378.8268980319293,
+        "hi": 430.7130183255476,
+        "loss": 430.7130183255476,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -99,
+        "lo": -466.21868297012736,
+        "hi": 324.1661453625387,
+        "loss": 466.21868297012736,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 70.24916124350942,
+      "warp": 70.24916124350942
+    },
+    {
+      "name": "22",
+      "opt": {
+        "shift": -186,
+        "lo": -423.86698473503316,
+        "hi": 424.14545872611615,
+        "loss": 424.14545872611615,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -186,
+      "D": {
+        "shift": -208,
+        "lo": -389.5974947073872,
+        "hi": 465.4224701467958,
+        "loss": 465.4224701467958,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -202,
+        "lo": -398.9274645315265,
+        "hi": 454.1641410641384,
+        "loss": 454.1641410641384,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -143,
+        "lo": -491.3191033408073,
+        "hi": 343.4960845086637,
+        "loss": 491.3191033408073,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 64.79816868779301,
+      "warp": 61.173848712559916
+    },
+    {
+      "name": "23",
+      "opt": {
+        "shift": -387,
+        "lo": -507.70217671818375,
+        "hi": 509.35510931811916,
+        "loss": 509.35510931811916,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -387,
+      "D": {
+        "shift": -419,
+        "lo": -453.42732416787015,
+        "hi": 574.2105232539302,
+        "loss": 574.2105232539302,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -398,
+        "lo": -489.0104366806765,
+        "hi": 531.646771532326,
+        "loss": 531.646771532326,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -347,
+        "lo": -575.9794281583072,
+        "hi": 428.3155956534598,
+        "loss": 575.9794281583072,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 59.32154527898649,
+      "warp": 57.22251529550094
+    },
+    {
+      "name": "24",
+      "opt": {
+        "shift": -346,
+        "lo": -614.5666031911883,
+        "hi": 612.9650272792824,
+        "loss": 614.5666031911883,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -367,
+        "lo": -578.2172111784952,
+        "hi": 656.0264134016714,
+        "loss": 656.0264134016714,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -375,
+        "lo": -564.399170255312,
+        "hi": 672.4331596044733,
+        "loss": 672.4331596044733,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -295,
+        "lo": -703.3064219294334,
+        "hi": 508.4251167274522,
+        "loss": 703.3064219294334,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 70.18879371967242,
+      "warp": 70.18879371967242
+    },
+    {
+      "name": "25",
+      "opt": {
+        "shift": -225,
+        "lo": -315.45118739943473,
+        "hi": 315.6902874783809,
+        "loss": 315.6902874783809,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -225,
+      "D": {
+        "shift": -233,
+        "lo": -303.0818427367292,
+        "hi": 330.7207824410162,
+        "loss": 330.7207824410162,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -241,
+        "lo": -290.72852516401866,
+        "hi": 345.7526175271167,
+        "loss": 345.7526175271167,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -170,
+        "lo": -400.92298406694016,
+        "hi": 212.39187845398646,
+        "loss": 400.92298406694016,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 69.63133239942144,
+      "warp": 69.63133239942145
+    },
+    {
+      "name": "26",
+      "opt": {
+        "shift": -564,
+        "lo": -437.40273258675916,
+        "hi": 437.7330032782159,
+        "loss": 437.7330032782159,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -564,
+      "D": {
+        "shift": -581,
+        "lo": -409.0590662121969,
+        "hi": 471.171472586809,
+        "loss": 471.171472586809,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -579,
+        "lo": -412.38967067564835,
+        "hi": 467.23709540157023,
+        "loss": 467.23709540157023,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -510,
+        "lo": -527.933200906288,
+        "hi": 331.57250266849604,
+        "loss": 527.933200906288,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 63.55655261866664,
+      "warp": 59.62065767557269
+    },
+    {
+      "name": "27",
+      "opt": {
+        "shift": -351,
+        "lo": -483.5153830041121,
+        "hi": 483.78010657333976,
+        "loss": 483.78010657333976,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -351,
+      "D": {
+        "shift": -378,
+        "lo": -439.24231640350007,
+        "hi": 536.9982744017238,
+        "loss": 536.9982744017238,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -360,
+        "lo": -468.7387289655531,
+        "hi": 501.517448519043,
+        "loss": 501.517448519043,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -308,
+        "lo": -554.3756974586978,
+        "hi": 399.06332650145276,
+        "loss": 554.3756974586978,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 82.62045471326785,
+      "warp": 82.62045471326785
+    },
+    {
+      "name": "28",
+      "opt": {
+        "shift": -382,
+        "lo": -485.14745274838265,
+        "hi": 485.147752898002,
+        "loss": 485.147752898002,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -337,
+      "D": {
+        "shift": -413,
+        "lo": -435.5996348118056,
+        "hi": 544.3782798158414,
+        "loss": 544.3782798158414,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -396,
+        "lo": -462.73331260559536,
+        "hi": 511.8937919514012,
+        "loss": 511.8937919514012,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -356,
+        "lo": -526.9362844195086,
+        "hi": 435.4906384077845,
+        "loss": 526.9362844195086,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 57.11392036829062,
+      "warp": 54.834898863890245
+    },
+    {
+      "name": "29",
+      "opt": {
+        "shift": -431,
+        "lo": -602.1015255989122,
+        "hi": 603.1537539702922,
+        "loss": 603.1537539702922,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -370,
+      "D": {
+        "shift": -463,
+        "lo": -551.5435366503771,
+        "hi": 663.0220704463852,
+        "loss": 663.0220704463852,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -453,
+        "lo": -567.315861561737,
+        "hi": 644.3102440175566,
+        "loss": 644.3102440175566,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -409,
+        "lo": -637.0056601854184,
+        "hi": 562.0104022081766,
+        "loss": 637.0056601854184,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 74.66326856767334,
+      "warp": 72.03602002813732
+    },
+    {
+      "name": "30",
+      "opt": {
+        "shift": -480,
+        "lo": -378.80401512524935,
+        "hi": 378.3683606881338,
+        "loss": 378.80401512524935,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": -528,
+      "D": {
+        "shift": -499,
+        "lo": -347.00191457531463,
+        "hi": 416.3251877146394,
+        "loss": 416.3251877146394,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -487,
+        "lo": -367.07419167440173,
+        "hi": 392.35058494106164,
+        "loss": 392.35058494106164,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -439,
+        "lo": -447.81300962778994,
+        "hi": 296.5155564643891,
+        "loss": 447.81300962778994,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 81.14165992287448,
+      "warp": 78.44008350214455
+    },
+    {
+      "name": "31",
+      "opt": {
+        "shift": -395,
+        "lo": -426.26336143466534,
+        "hi": 424.4964850637703,
+        "loss": 426.26336143466534,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": -406,
+      "D": {
+        "shift": -404,
+        "lo": -411.72058658413386,
+        "hi": 442.12268091391456,
+        "loss": 442.12268091391456,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -420,
+        "lo": -385.9203014103595,
+        "hi": 473.464603456324,
+        "loss": 473.464603456324,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -357,
+        "lo": -487.90990631202493,
+        "hi": 350.10398660100515,
+        "loss": 487.90990631202493,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 83.75247247718461,
+      "warp": 82.49971546868791
+    },
+    {
+      "name": "32",
+      "opt": {
+        "shift": -715,
+        "lo": -422.9118044083393,
+        "hi": 421.82203673721267,
+        "loss": 422.9118044083393,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -703,
+      "D": {
+        "shift": -709,
+        "lo": -432.2624071982502,
+        "hi": 410.70687659427756,
+        "loss": 432.2624071982502,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -759,
+        "lo": -354.64624247320165,
+        "hi": 503.36981198494385,
+        "loss": 503.36981198494385,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -680,
+        "lo": -477.59840917106,
+        "hi": 357.0004885046003,
+        "loss": 477.59840917106,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 66.80220796053213,
+      "warp": 66.80220796053212
+    },
+    {
+      "name": "33",
+      "opt": {
+        "shift": -588,
+        "lo": -561.922563604285,
+        "hi": 561.9755296979376,
+        "loss": 561.9755296979376,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -550,
+      "D": {
+        "shift": -602,
+        "lo": -539.1446147678417,
+        "hi": 589.1841205780817,
+        "loss": 589.1841205780817,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -622,
+        "lo": -506.68713505848467,
+        "hi": 628.0642434637164,
+        "loss": 628.0642434637164,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -558,
+        "lo": -610.894700123766,
+        "hi": 503.691472980028,
+        "loss": 610.894700123766,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 75.72391302600607,
+      "warp": 75.72391302600609
+    },
+    {
+      "name": "34",
+      "opt": {
+        "shift": -424,
+        "lo": -635.3506569805269,
+        "hi": 633.584653327462,
+        "loss": 635.3506569805269,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -395,
+      "D": {
+        "shift": -437,
+        "lo": -614.6209506132826,
+        "hi": 658.355963254545,
+        "loss": 658.355963254545,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -468,
+        "lo": -565.3275608869104,
+        "hi": 717.4504221574255,
+        "loss": 717.4504221574255,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -398,
+        "lo": -676.9127493153886,
+        "hi": 584.0600010819318,
+        "loss": 676.9127493153886,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 84.28888739412301,
+      "warp": 82.6330511628181
+    },
+    {
+      "name": "35",
+      "opt": {
+        "shift": -574,
+        "lo": -345.0863966996206,
+        "hi": 345.45032403906106,
+        "loss": 345.45032403906106,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -574,
+      "D": {
+        "shift": -601,
+        "lo": -300.9063288867528,
+        "hi": 399.170479909049,
+        "loss": 399.170479909049,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -574,
+        "lo": -345.0863966996206,
+        "hi": 345.45032403906106,
+        "loss": 345.45032403906106,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -537,
+        "lo": -405.97659339232024,
+        "hi": 271.8817314754332,
+        "loss": 405.97659339232024,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 68.42068634318089,
+      "warp": 64.33336172826539
+    },
+    {
+      "name": "36",
+      "opt": {
+        "shift": -772,
+        "lo": -386.94520714199484,
+        "hi": 387.91669502151086,
+        "loss": 387.91669502151086,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -798,
+        "lo": -343.60221651076193,
+        "hi": 440.24046834600017,
+        "loss": 440.24046834600017,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -775,
+        "lo": -381.93430499047724,
+        "hi": 393.95255654244266,
+        "loss": 393.95255654244266,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -749,
+        "lo": -425.44695377782375,
+        "hi": 341.6548291487692,
+        "loss": 425.44695377782375,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 70.70302388289667,
+      "warp": 69.35715653854328
+    },
+    {
+      "name": "37",
+      "opt": {
+        "shift": -582,
+        "lo": -485.39604660708625,
+        "hi": 486.57233843121816,
+        "loss": 486.57233843121816,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -584,
+        "lo": -481.9852805487913,
+        "hi": 490.6484826678505,
+        "loss": 490.6484826678505,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -620,
+        "lo": -420.8065117379256,
+        "hi": 564.0499189089752,
+        "loss": 564.0499189089752,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -558,
+        "lo": -526.4247210035784,
+        "hi": 437.6727125931665,
+        "loss": 526.4247210035784,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 68.48918171869883,
+      "warp": 67.33962472545585
+    },
+    {
+      "name": "38",
+      "opt": {
+        "shift": -488,
+        "lo": -571.1050027605673,
+        "hi": 572.4239081639619,
+        "loss": 572.4239081639619,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -499,
+        "lo": -552.5588905005725,
+        "hi": 594.6250541447093,
+        "loss": 594.6250541447093,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -519,
+        "lo": -518.9316948022132,
+        "hi": 635.0021123254502,
+        "loss": 635.0021123254502,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -450,
+        "lo": -635.4446578530789,
+        "hi": 495.76313093640323,
+        "loss": 635.4446578530789,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 64.8937859008739,
+      "warp": 60.98252674740524
+    },
+    {
+      "name": "39",
+      "opt": {
+        "shift": -575,
+        "lo": -575.4969485655758,
+        "hi": 575.3541029108261,
+        "loss": 575.4969485655758,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -575,
+      "D": {
+        "shift": -585,
+        "lo": -559.0560306208904,
+        "hi": 594.7423087336992,
+        "loss": 594.7423087336992,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -612,
+        "lo": -514.7935220816678,
+        "hi": 647.1169866267705,
+        "loss": 647.1169866267705,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -548,
+        "lo": -620.012883693388,
+        "hi": 523.0334092014378,
+        "loss": 620.012883693388,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 85.6969592117938,
+      "warp": 85.42312229789155
+    },
+    {
+      "name": "40",
+      "opt": {
+        "shift": -698,
+        "lo": -394.3900798674336,
+        "hi": 394.23299802163865,
+        "loss": 394.3900798674336,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -698,
+      "D": {
+        "shift": -724,
+        "lo": -351.0306711443498,
+        "hi": 446.15011226075467,
+        "loss": 446.15011226075467,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -703,
+        "lo": -386.0390689370373,
+        "hi": 404.21460270573806,
+        "loss": 404.21460270573806,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -658,
+        "lo": -461.4147018756681,
+        "hi": 314.42258607145016,
+        "loss": 461.4147018756681,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 72.98172546494419,
+      "warp": 72.90503496175316
+    },
+    {
+      "name": "41",
+      "opt": {
+        "shift": -718,
+        "lo": -393.0355336515244,
+        "hi": 391.4837926095795,
+        "loss": 393.0355336515244,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -718,
+      "D": {
+        "shift": -721,
+        "lo": -387.9001750180856,
+        "hi": 397.54241651303465,
+        "loss": 397.54241651303465,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -742,
+        "lo": -352.02141874860666,
+        "hi": 439.9703694402856,
+        "loss": 439.9703694402856,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -685,
+        "lo": -449.6827342290054,
+        "hi": 324.8802083396286,
+        "loss": 449.6827342290054,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 74.13512884730329,
+      "warp": 74.13512884730329
+    },
+    {
+      "name": "42",
+      "opt": {
+        "shift": -446,
+        "lo": -493.1877455861454,
+        "hi": 494.45526462616107,
+        "loss": 494.45526462616107,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -458,
+        "lo": -473.2169300824815,
+        "hi": 518.2539083127967,
+        "loss": 518.2539083127967,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -475,
+        "lo": -444.98753937602885,
+        "hi": 551.9806643393541,
+        "loss": 551.9806643393541,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -410,
+        "lo": -553.316774994912,
+        "hi": 423.101582513269,
+        "loss": 553.316774994912,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 78.45822606737256,
+      "warp": 78.25227513296606
+    },
+    {
+      "name": "43",
+      "opt": {
+        "shift": -552,
+        "lo": -469.24899879636234,
+        "hi": 467.67340651911536,
+        "loss": 469.24899879636234,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "allowed": -590,
+      "D": {
+        "shift": -579,
+        "lo": -426.491392658253,
+        "hi": 519.5699878958635,
+        "loss": 519.5699878958635,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -566,
+        "lo": -447.0595196228318,
+        "hi": 494.57867794035036,
+        "loss": 494.57867794035036,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "corner": {
+        "shift": -523,
+        "lo": -515.3423168276413,
+        "hi": 411.9696042365859,
+        "loss": 515.3423168276413,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 60.092243588869444,
+      "warp": 58.95403549275049
+    },
+    {
+      "name": "44",
+      "opt": {
+        "shift": -662,
+        "lo": -590.8691769940887,
+        "hi": 590.2844174642311,
+        "loss": 590.8691769940887,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": null,
+      "D": {
+        "shift": -689,
+        "lo": -545.773856678992,
+        "hi": 644.0264531674125,
+        "loss": 644.0264531674125,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -684,
+        "lo": -554.1121163347402,
+        "hi": 634.0714674839745,
+        "loss": 634.0714674839745,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": -632,
+        "lo": -641.1722152258068,
+        "hi": 530.6142868245222,
+        "loss": 641.1722152258068,
+        "importOK": false,
+        "exportOK": false,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 65.70899923123648,
+      "warp": 63.448962249655196
+    },
+    {
+      "name": "45",
+      "opt": {
+        "shift": -770,
+        "lo": -340.83038739687856,
+        "hi": 341.0849571233377,
+        "loss": 341.0849571233377,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -770,
+      "D": {
+        "shift": -775,
+        "lo": -332.8037136274798,
+        "hi": 350.7994680981481,
+        "loss": 350.7994680981481,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -791,
+        "lo": -307.15644189844164,
+        "hi": 381.8936991879336,
+        "loss": 381.8936991879336,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -741,
+        "lo": -387.49682040456264,
+        "hi": 284.7637919661544,
+        "loss": 387.49682040456264,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 74.77904521779874,
+      "warp": 73.14185954909439
+    },
+    {
+      "name": "46",
+      "opt": {
+        "shift": -588,
+        "lo": -373.38278535986143,
+        "hi": 374.2235125093091,
+        "loss": 374.2235125093091,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -588,
+      "D": {
+        "shift": -606,
+        "lo": -345.90743922938213,
+        "hi": 407.32991549873844,
+        "loss": 407.32991549873844,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -599,
+        "lo": -356.5837140875548,
+        "hi": 394.45311080001517,
+        "loss": 394.45311080001517,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -554,
+        "lo": -425.4764586645662,
+        "hi": 311.73748476684744,
+        "loss": 425.4764586645662,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 66.42590868294005,
+      "warp": 64.899116532454
+    },
+    {
+      "name": "47",
+      "opt": {
+        "shift": -696,
+        "lo": -490.8715331064301,
+        "hi": 489.90686261162574,
+        "loss": 490.8715331064301,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": -696,
+      "D": {
+        "shift": -725,
+        "lo": -442.88243383795066,
+        "hi": 546.570423050439,
+        "loss": 546.570423050439,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": -709,
+        "lo": -469.3303729541518,
+        "hi": 515.3001690759456,
+        "loss": 515.3001690759456,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": -680,
+        "lo": -517.4471587497944,
+        "hi": 458.67072172509876,
+        "loss": 517.4471587497944,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 78.64764765347505,
+      "warp": 76.14521872685164
+    },
+    {
+      "name": "yard",
+      "opt": {
+        "shift": -8,
+        "lo": -239.58655510223187,
+        "hi": 240.9082661809263,
+        "loss": 240.9082661809263,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "allowed": -3,
+      "D": {
+        "shift": -12,
+        "lo": -231.40117419254554,
+        "hi": 249.80644188243429,
+        "loss": 249.80644188243429,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "U": {
+        "shift": -9,
+        "lo": -237.5399416253346,
+        "hi": 243.13284011621988,
+        "loss": 243.13284011621988,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": 23,
+        "lo": -303.1218096485611,
+        "hi": 171.9366297398633,
+        "loss": 303.1218096485611,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "k": 5,
+      "gain": 41.27992927607359,
+      "warp": 39.84275077307624
+    },
+    {
+      "name": "swiss",
+      "credit": "©swisstopo",
+      "opt": {
+        "shift": 239,
+        "lo": -311.61838774757894,
+        "hi": 310.115146960447,
+        "loss": 311.61838774757894,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": 239,
+      "D": {
+        "shift": 233,
+        "lo": -302.5816192455352,
+        "hi": 319.6395312525876,
+        "loss": 319.6395312525876,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "U": {
+        "shift": 234,
+        "lo": -304.08763563025303,
+        "hi": 318.0521887951249,
+        "loss": 318.0521887951249,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "corner": {
+        "shift": 278,
+        "lo": -370.3961335093732,
+        "hi": 248.18921137679882,
+        "loss": 370.3961335093732,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 5,
+      "gain": 3.700349770264428,
+      "warp": 3.609683103597761
+    },
+    {
+      "name": "saddle",
+      "opt": {
+        "shift": 0,
+        "lo": -33.333333333333336,
+        "hi": 33.333333333333336,
+        "loss": 33.333333333333336,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "allowed": 0,
+      "D": {
+        "shift": 333,
+        "lo": -66.63333333333334,
+        "hi": 0.03333333333333333,
+        "loss": 66.63333333333334,
+        "importOK": false,
+        "exportOK": true,
+        "fits": false
+      },
+      "U": {
+        "shift": -333,
+        "lo": -0.03333333333333333,
+        "hi": 66.63333333333334,
+        "loss": 66.63333333333334,
+        "importOK": true,
+        "exportOK": false,
+        "fits": false
+      },
+      "corner": {
+        "shift": 0,
+        "lo": -33.333333333333336,
+        "hi": 33.333333333333336,
+        "loss": 33.333333333333336,
+        "importOK": true,
+        "exportOK": true,
+        "fits": true
+      },
+      "k": 1,
+      "gain": 66.66666666666667,
+      "warp": 66.66666666666667
+    }
+  ]
+}
